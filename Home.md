@@ -1,8 +1,8 @@
 ### Welcome to the Snake3d wiki!
 
-Game made with babylon.js
+Game made with **babylon.js**
 
-Copy the code in the playground babylon.js or change the function createScene int your code.
+Copy the code in the playground **babylon.js** or change the function createScene int your code.
 
     Play with ZQSD key, and R to restart the game when you lose or win.
 
